@@ -1,0 +1,7 @@
+﻿stateDiagram-v2
+  [*] --> Idle
+  Idle --> Generating: submit idea
+  Generating --> Success: Nebius response
+  Generating --> Error: missing key/API error
+  Success --> Idle
+  Error --> Idle

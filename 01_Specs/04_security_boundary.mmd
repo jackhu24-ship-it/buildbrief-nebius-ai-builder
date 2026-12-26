@@ -1,0 +1,12 @@
+﻿flowchart LR
+  subgraph Public
+    User[User]
+  end
+  subgraph App
+    UI[UI]
+    API[FastAPI]
+  end
+  subgraph Nebius
+    TF[Token Factory API]
+  end
+  User --> UI --> API --> TF

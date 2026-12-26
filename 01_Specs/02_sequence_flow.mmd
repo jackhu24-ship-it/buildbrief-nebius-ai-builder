@@ -1,0 +1,10 @@
+﻿sequenceDiagram
+  participant U as User
+  participant UI as Web UI
+  participant API as FastAPI
+  participant TF as Nebius Token Factory
+  U->>UI: Enter idea + constraints
+  UI->>API: POST /generate
+  API->>TF: chat.completions.create (runtime)
+  TF-->>API: Markdown brief
+  API-->>UI: Render result

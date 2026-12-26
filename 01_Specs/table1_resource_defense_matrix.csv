@@ -1,0 +1,5 @@
+﻿control,owner,status,note
+NEBIUS_API_KEY,local env only,TBD,No secrets in repo
+Input validation,app layer,partial,Empty idea rejected
+Rate/cost control,operator,TBD,Use free credits and monitor usage
+License,repo root,ready,MIT
